@@ -1,6 +1,6 @@
 services:
   showcase:
-    image: code.aardvark-halibut.ts.net/daniel/showcase:latest
+    image: code.aardvark-halibut.ts.net/daniel/showcase:0.2.5@sha256:d2f7e04c96ab3d0a1ac2c316d186e6bcb03d6d865a6f4267d4e2f97c3c5205c1
     container_name: showcase
     restart: unless-stopped
     ports:
